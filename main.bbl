@@ -1,0 +1,187 @@
+\begin{thebibliography}{10}
+
+\bibitem{Luo2025}
+Yuanrong Luo, Lichun Qiao, Miaoqian Li, Xinyue Wen, Wenbin Zhang, and Xianwen Li.
+\newblock Global, regional, national epidemiology and trends of parkinson’s disease from 1990 to 2021: findings from the global burden of disease study 2021.
+\newblock {\em Frontiers in Aging Neuroscience}, 16, January 2025.
+
+\bibitem{VzquezVlez2021}
+Gabriel~E. Vázquez-Vélez and Huda~Y. Zoghbi.
+\newblock Parkinson’s disease genetics and pathophysiology.
+\newblock {\em Annual Review of Neuroscience}, 44(1):87--108, July 2021.
+
+\bibitem{Wijers2024}
+Anke Wijers, Anirudhan Ravi, Silvia~M.A.A. Evers, Gerrit Tissingh, and Ghislaine~A.P.G. van Mastrigt.
+\newblock Systematic review of the cost of illness of parkinson’s disease from a societal perspective.
+\newblock {\em Movement Disorders}, 39(11):1938–1951, September 2024.
+
+\bibitem{Albarmawi2022}
+Husam Albarmawi, Shujia Zhou, Lisa~M Shulman, Aakash~Bipin Gandhi, Abree Johnson, Daniela~E Myers, David Gray, Jose Alvir, and Eberechukwu Onukwugha.
+\newblock The economic burden of parkinson disease among medicare beneficiaries.
+\newblock {\em Journal of Managed Care \& Specialty Pharmacy}, 28(4):405--414, April 2022.
+
+\bibitem{Aarsland2003}
+Dag Aarsland, Kjeld Andersen, Jan~P. Larsen, and Anette Lolk.
+\newblock Prevalence and characteristics of dementia in parkinson disease: An 8-year prospective study.
+\newblock {\em Archives of Neurology}, 60(3):387, March 2003.
+
+\bibitem{Maclagan2023}
+Laura~C. Maclagan, Connie Marras, Isabella~J. Sewell, C.~Fangyun Wu, Debra~A. Butt, Karen Tu, and Susan~E. Bronskill.
+\newblock Trends in health service use among persons with parkinson’s disease by rurality: A population-based repeated cross-sectional study.
+\newblock {\em PLOS ONE}, 18(5):e0285585, May 2023.
+
+\bibitem{Zhang2022}
+Wei Zhang, Zhuokun Yang, Hantao Li, Debin Huang, Lipeng Wang, Yanzhao Wei, Lei Zhang, Lin Ma, Huanhuan Feng, Jing Pan, Yuzhu Guo, and Piu Chan.
+\newblock Multimodal data for the detection of freezing of gait in parkinson’s disease.
+\newblock {\em Scientific Data}, 9(1), October 2022.
+
+\bibitem{Nutt2011}
+John~G Nutt, Bastiaan~R Bloem, Nir Giladi, Mark Hallett, Fay~B Horak, and Alice Nieuwboer.
+\newblock Freezing of gait: moving forward on a mysterious clinical phenomenon.
+\newblock {\em The Lancet Neurology}, 10(8):734–744, August 2011.
+
+\bibitem{Conde2023}
+Carolina~I. Conde, Charlotte Lang, Christian~R. Baumann, Chris~A. Easthope, William~R. Taylor, and Deepak~K. Ravi.
+\newblock Triggers for freezing of gait in individuals with parkinson’s disease: a systematic review.
+\newblock {\em Frontiers in Neurology}, 14, December 2023.
+
+\bibitem{Zach2015}
+Heidemarie Zach, Michiel Dirkx, Bastiaan~R. Bloem, and Rick~C. Helmich.
+\newblock The clinical evaluation of parkinson’s tremor.
+\newblock {\em Journal of Parkinson’s Disease}, 5(3):471–474, September 2015.
+
+\bibitem{Kondo2022}
+Yuki Kondo, Katsuhiro Mizuno, Kyota Bando, Ippei Suzuki, Takuya Nakamura, Shusei Hashide, Hideki Kadone, and Kenji Suzuki.
+\newblock Measurement accuracy of freezing of gait scoring based on videos.
+\newblock {\em Frontiers in Human Neuroscience}, 16, May 2022.
+
+\bibitem{Li2022}
+Wendan Li, Xiujun Chen, Jintao Zhang, Jianjun Lu, Chencheng Zhang, Hongmin Bai, Junchao Liang, Jiajia Wang, Hanqiang Du, Gaici Xue, Yun Ling, Kang Ren, Weishen Zou, Cheng Chen, Mengyan Li, Zhonglue Chen, and Haiqiang Zou.
+\newblock Recognition of freezing of gait in parkinson’s disease based on machine vision.
+\newblock {\em Frontiers in Aging Neuroscience}, 14, July 2022.
+
+\bibitem{Huang2023}
+Tinghuai Huang, Meng Li, and Jianwei Huang.
+\newblock Recent trends in wearable device used to detect freezing of gait and falls in people with parkinson’s disease: A systematic review.
+\newblock {\em Frontiers in Aging Neuroscience}, 15, February 2023.
+
+\bibitem{LunaOrtiz2023}
+Irving Luna-Ortiz, Mario Aldape-Pérez, Abril~Valeria Uriarte-Arcia, Alejandro Rodríguez-Molina, Antonio Alarcón-Paredes, and Elías Ventura-Molina.
+\newblock Parkinson’s disease detection from voice recordings using associative memories.
+\newblock {\em Healthcare}, 11(11):1601, May 2023.
+
+\bibitem{Thomas2017}
+Mathew Thomas, Abhishek Lenka, and Pramod Kumar~Pal.
+\newblock Handwriting analysis in parkinson’s disease: Current status and future directions.
+\newblock {\em Movement Disorders Clinical Practice}, 4(6):806–818, November 2017.
+
+\bibitem{Chowdhury2025}
+Nishu Chowdhury, Utpol~Kanti Das, Sadia Sazzad, Amit Chowdhury, and Panna Das.
+\newblock Multimodal approach for early diagnosis of parkinson’s disease using pet imaging, tremor detection, and machine learning.
+\newblock {\em Psychiatry Research: Neuroimaging}, 353:112063, October 2025.
+
+\bibitem{daphnet_freezing_of_gait_245}
+Daniel Roggen, Meir Plotnik, and Jeff Hausdorff.
+\newblock Daphnet freezing of gait.
+\newblock UCI Machine Learning Repository, 2010.
+\newblock {DOI}: https://doi.org/10.24432/C56K78.
+
+\bibitem{Borz2023}
+Luigi Borzì, Luis Sigcha, and Gabriella Olmo.
+\newblock Context recognition algorithms for energy-efficient freezing-of-gait detection in parkinson’s disease.
+\newblock {\em Sensors}, 23(9):4426, April 2023.
+
+\bibitem{Marques2023}
+João Marques and Plinio Moreno.
+\newblock Online fall detection using wrist devices.
+\newblock {\em Sensors}, 23(3):1146, January 2023.
+
+\bibitem{Sucerquia2017}
+Angela Sucerquia, José López, and Jesús Vargas-Bonilla.
+\newblock Sisfall: A fall and movement dataset.
+\newblock {\em Sensors}, 17(1):198, January 2017.
+
+\bibitem{Monipar2023}
+Luis Sigcha, Ignacio Pavón, Guillermo De~Arcas, Nélson Costa, Susana Costa, Pedro Arezes, Juan~Manuel López, and Carlos Polvorinos.
+\newblock Monipar database: smartwatch movement data to monitor motor competency in subjects with parkinson's disease, 2023.
+
+\bibitem{Sigcha2023}
+Luis Sigcha, Carlos Polvorinos-Fernández, Nélson Costa, Susana Costa, Pedro Arezes, Miguel Gago, Chaiwoo Lee, Juan~Manuel López, Guillermo de~Arcas, and Ignacio Pavón.
+\newblock Monipar: movement data collection tool to monitor motor symptoms in parkinson’s disease using smartwatches and smartphones.
+\newblock {\em Frontiers in Neurology}, 14, December 2023.
+
+\bibitem{OxfordVoiceDataset}
+Max~Little Athanasios~Tsanas.
+\newblock Parkinsons telemonitoring, 2009.
+
+\bibitem{Tsanas2010}
+A.~Tsanas, M.A. Little, P.E. McSharry, and L.O. Ramig.
+\newblock Accurate telemonitoring of parkinson’s disease progression by noninvasive speech tests.
+\newblock {\em IEEE Transactions on Biomedical Engineering}, 57(4):884–893, April 2010.
+
+\bibitem{Adams2017}
+Warwick~R. Adams.
+\newblock High-accuracy detection of early parkinson’s disease using multiple characteristics of finger movement while typing.
+\newblock {\em PLOS ONE}, 12(11):e0188226, November 2017.
+
+\bibitem{Goetz2007}
+Christopher~G. Goetz, Stanley Fahn, Pablo Martinez‐Martin, Werner Poewe, Cristina Sampaio, Glenn~T. Stebbins, Matthew~B. Stern, Barbara~C. Tilley, Richard Dodel, Bruno Dubois, Robert Holloway, Joseph Jankovic, Jaime Kulisevsky, Anthony~E. Lang, Andrew Lees, Sue Leurgans, Peter~A. LeWitt, David Nyenhuis, C.~Warren Olanow, Olivier Rascol, Anette Schrag, Jeanne~A. Teresi, Jacobus~J. Van~Hilten, and Nancy LaPelle.
+\newblock Movement disorder society‐sponsored revision of the unified parkinson’s disease rating scale (mds‐updrs): Process, format, and clinimetric testing plan.
+\newblock {\em Movement Disorders}, 22(1):41–47, January 2007.
+
+\bibitem{Holden2017}
+Samantha~K. Holden, Taylor Finseth, Stefan~H. Sillau, and Brian~D. Berman.
+\newblock Progression of <scp>mds</scp>‐<scp>updrs</scp> scores over five years in de novo parkinson disease from the parkinson’s progression markers initiative cohort.
+\newblock {\em Movement Disorders Clinical Practice}, 5(1):47–53, November 2017.
+
+\bibitem{Basaklar2021}
+Toygun Basaklar, Yigit Tuncel, and Umit~Y. Ogras.
+\newblock Subject-independent freezing of gait (fog) prediction in parkinson’s disease patients.
+\newblock In {\em 2021 IEEE Biomedical Circuits and Systems Conference (BioCAS)}, page 1–6. IEEE, October 2021.
+
+\bibitem{Kleanthous2020}
+Natasa Kleanthous, Abir~Jaafar Hussain, Wasiq Khan, and Panos Liatsis.
+\newblock A new machine learning based approach to predict freezing of gait.
+\newblock {\em Pattern Recognition Letters}, 140:119–126, December 2020.
+
+\bibitem{Naghavi2019}
+Nader Naghavi, Aaron Miller, and Eric Wade.
+\newblock Towards real-time prediction of freezing of gait in patients with parkinson’s disease: Addressing the class imbalance problem.
+\newblock {\em Sensors}, 19(18):3898, September 2019.
+
+\bibitem{Prathima}
+Prathima P.
+\newblock Detecting real-time fall of elderly people using machine learning.
+\newblock {\em International Journal for Research in Applied Science and Engineering Technology}, 9(12):1913–1918, December 2021.
+
+\bibitem{Hussain}
+Faisal Hussain, Muhammad~Basit Umair, Muhammad Ehatisham{-}ul{-}Haq, Ivan~Miguel Pires, T{\^{a}}nia Valente, Nuno~M. Garcia, and Nuno Pombo.
+\newblock An efficient machine learning-based elderly fall detection algorithm.
+\newblock {\em CoRR}, abs/1911.11976, 2019.
+
+\bibitem{Yacchirema2019}
+Diana Yacchirema, Jara~Suárez de~Puga, Carlos Palau, and Manuel Esteve.
+\newblock Fall detection system for elderly people using iot and ensemble machine learning algorithm.
+\newblock {\em Personal and Ubiquitous Computing}, 23(5–6):801–817, January 2019.
+
+\bibitem{Sun2023}
+M.~Sun, W.~Jung, K.~Koltermann, G.~Zhou, A.~Watson, G.~Blackwell, N.~Helm, L.~Cloud, and I.~Pretzer-Aboff.
+\newblock Parkinson's disease action tremor detection with supervised-learning models.
+\newblock In {\em IEEE International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)}, pages 1--10. IEEE, 2023.
+
+\bibitem{Balachandar2022}
+Arjun Balachandar, Musleh Algarni, Lais Oliveira, Luca Marsili, Aristide Merola, Andrea Sturchio, Alberto~J. Espay, William~D. Hutchison, Aniruddh Balasubramaniam, Frank Rudzicz, and Alfonso Fasano.
+\newblock Are smartphones and machine learning enough to diagnose tremor?
+\newblock {\em Journal of Neurology}, 269(11):6104–6115, July 2022.
+
+\bibitem{Mahadevan2020}
+Nikhil Mahadevan, Charmaine Demanuele, Hao Zhang, Dmitri Volfson, Bryan Ho, Michael~Kelley Erb, and Shyamal Patel.
+\newblock Development of digital biomarkers for resting tremor and bradykinesia using a wrist-worn wearable device.
+\newblock {\em npj Digital Medicine}, 3(1), January 2020.
+
+\bibitem{Fujikawa2022}
+Joji Fujikawa, Ryoma Morigaki, Nobuaki Yamamoto, Teruo Oda, Hiroshi Nakanishi, Yuishin Izumi, and Yasushi Takagi.
+\newblock Therapeutic devices for motor symptoms in parkinson’s disease: Current progress and a systematic review of recent randomized controlled trials.
+\newblock {\em Frontiers in Aging Neuroscience}, 14, March 2022.
+
+\end{thebibliography}

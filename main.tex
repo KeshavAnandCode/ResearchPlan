@@ -1,0 +1,199 @@
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage{graphicx} % For images
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black, citecolor=black]{hyperref}
+
+\usepackage[T1]{fontenc}  % ensures proper font encoding
+\usepackage{textcomp}      % provides \texteuro
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{booktabs}   % in your preamble
+\renewcommand{\arraystretch}{1.2} % row height
+\usepackage{subcaption}   % add in preamble
+
+
+% ---------- Word-style margins ----------
+\setlength{\oddsidemargin}{0in}  
+\setlength{\evensidemargin}{0in} 
+\setlength{\textwidth}{6.5in}    
+\setlength{\topmargin}{-0.5in}      
+\setlength{\textheight}{9in} 
+
+\setlength{\parindent}{0pt}
+
+
+\titleformat{\section} % top-level section
+  {\Large\bfseries\scshape} % Large font, bold, small caps
+  {\thesection} % shows 1, 2, 3, ...
+  {1em} % spacing between number and title
+  {}
+
+\titleformat{\subsection}
+  {\large\bfseries\scshape}
+  {\thesubsection}
+  {1.5em} % slightly more spacing
+  {}
+
+\titleformat{\subsubsection}
+  {\normalsize\bfseries}
+  {\thesubsubsection}
+  {2em} % more spacing for deeper hierarchy
+  {}
+
+\begin{document}
+
+\graphicspath{{./images/}} % Directory for images
+
+
+
+
+% ---------- COVER PAGE ----------
+\begin{titlepage}
+    \thispagestyle{empty}       % no number printed on cover page
+
+    \centering
+    \vspace*{1.5cm}
+
+    % Title in sentence case
+    {
+        \Huge
+        \setlength{\baselineskip}{36pt}
+        Gait Guardian: Real-Time Signal Processing and Machine Learning for Parkinson’s Disease Patients (III)\par
+    }
+    \vspace{1.5cm}
+
+    % Author in small caps (just below title)
+    {\Large \textsc{Keshav Gopalan Anand}\par}
+
+    % Push category, school, journal, date toward the bottom
+    \vfill
+
+    % Double-spaced block for other info
+    {\large
+    \setlength{\baselineskip}{36pt} % approximate double spacing for 12pt font
+    {Systems Software}\par
+    {Plano East Senior High School}\par
+    {October 2025}\par
+    \vspace*{1.5cm}
+    }
+\end{titlepage}
+
+% ---------- MAIN DOCUMENT ----------
+
+\pagenumbering{roman}       % start roman numerals
+\setcounter{page}{2}
+
+
+\tableofcontents
+
+\noindent\rule{\textwidth}{0.4pt}\par % horizontal line
+
+
+\newpage
+\pagenumbering{arabic}       % switch to 1, 2, 3...
+\setcounter{page}{1}         % start main text at page 1
+
+
+\section{Project Information}
+
+Student Name: Keshav Gopalan Anand \\
+School: Plano East Senior High School \\
+Project Title: Gait Guardian: Real-Time Signal Processing and Machine Learning for Parkinson’s Disease Patients (III) \\
+Category: Systems Software \\
+Team Project: No \\
+Planned Start Date: 01 December 2025 \\
+
+\section{Research Locations}
+
+All research is conducted at the student's home in Plano, Texas, utilizing personal computing resources and online databases.\\
+The research location is 3809 Sagewood Court, Plano, TX 75025.\\
+
+\section{Rationale}
+
+Parkinson’s disease (PD) is a movement disorder of the nervous system that worsens over time. 
+Among advanced PD patients, Freezing of Gait (FoG) is a debilitating episodic symptom that occurs when a patient has the intent 
+to walk but is physically unable to. This increases the risk for falls and other potentially fatal injuries. 
+These falls severely harm the physical state of the patient and can take a great mental toll on the patient due 
+to the uncertainty of when they occur. Thus, it is imperative to create a solution that can help avert these states 
+altogether, especially in rural areas that do not have access to high-end resources. This project will help successfully
+predict these freezing of gait episodes in real-time and trigger auditory cues, which are shown to help reduce the
+severity of FOG episodes and in some cases avert the episode altogether, to improve quality of life for Parkinson's patients.
+This research is scientifically important as it is a unique and low-cost end-to-end solution that can outperform state of the
+art models and is catered to rural areas that might not have access to the best treatment.
+Existing solutions are either not real-time, not accurate enough, or too expensive for the average patient to afford.
+Moreover, existing models fail to generalize well across different patients, and
+there is no holistic end-to-end implementation that combines both hardware and software to tackle this problem.
+Additionally, hardware will be thoroughly embedded with software to ensure that the solution is low cost,
+allowing this universal problem to be solved.
+
+\section{Engineering Goal}
+
+This project aims to develop a fully functional holistic solution that uses ML to aid PD patients in real time. \\
+
+In doing so, the following criteria must be met:\\
+
+\begin{itemize}
+    \item The model must achieve high accuracies (depending on the task), with an emphasis on minimizing false positives
+    \item The system must operate in real-time with a latency of less than 200 milliseconds
+    \item The hardware components must be cost-effective, with a total cost not exceeding \$100
+    \item The solution must be user-friendly and easily operable by patients with minimal technical knowledge
+    \item The system must be able to warn patients of obstacles in their path to allow full concentration on walking
+\end{itemize}
+
+\section{Materials and Resources}
+The following materials and resources will be used for this project:\\
+\begin{itemize}
+\item MEMS Accelerometer (MPU-6050)
+\item ESP32-S3 development board (with USB)
+\item MacBook Pro
+\item Arducam camera module
+\item 3D printer (with ABS filament)
+\item OnShape (CAD software)
+\item USB-C male-to-male cable
+\item Custom PCB
+\end{itemize}
+
+\section{Methodology}
+
+
+This study will develop a unified multimodal framework for detecting Parkinson's Disease (PD) indicators, predicting motor events, and estimating symptom severity. To achieve this, the procedure will begin with the collection and organization of diverse datasets representing gait disturbances, tremor activity, fall-like movements, keystroke dynamics, and sustained vowel phonations. These datasets will include both wearable sensor signals and behavioral or audio-based recordings. All data will be segmented into fixed-length, partially overlapping windows chosen according to the temporal characteristics of each task, ensuring consistency across modalities and allowing models to capture evolving patterns within each sample.
+\\\\
+After segmentation, all data will undergo preprocessing tailored to the characteristics of its modality. Sensor signals will be resampled when necessary to achieve consistent sampling rates across sources, and filters such as low-pass, band-pass, or smoothing filters will be applied to remove noise and isolate the frequency bands relevant to PD-related movements. Normalization techniques, including z-score scaling and min--max normalization, will be used to reduce inter-subject variability and mitigate sensor placement effects. Non-sensor data, including keystroke and voice samples, will also be cleaned and normalized. Keystroke logs will be filtered for missing, corrupted, or extreme timing values and standardized relative to subject-specific baselines, while audio samples will undergo noise reduction, silence trimming, and normalization of amplitude to ensure cross-sample comparability.
+\\\\
+Following preprocessing, each windowed segment will be transformed into feature representations designed to capture salient characteristics of PD-related behavior. Time-domain features will quantify magnitude, variability, and short-term temporal dynamics within the signals, while frequency-domain features derived using the Fast Fourier Transform (FFT) will capture periodicity, harmonic structure, and spectral energy linked to tremor oscillations or vocal impairments. These combined features will provide structured numerical inputs suitable for both classical machine-learning algorithms and deep learning models.
+\\\\
+Model development will proceed by training multiple specialized architectures aligned with the distinct tasks of the study. A hybrid CNN--BiLSTM model will be constructed to analyze temporal patterns leading up to freezing-of-gait events, leveraging both spatial and recurrent components to recognize precursors to freeze episodes. For fall detection, ensemble machine-learning methods will be developed to enhance robustness across varying sensor positions and subject demographics. Tremor detection will use a lightweight one-dimensional convolutional neural network optimized to identify oscillatory patterns characteristic of PD tremor. To estimate motor severity from keystroke dynamics, a dual-stream system combining convolutional modeling with an ensemble regressor will be implemented to produce continuous UPDRS predictions. Additionally, a multilayer perceptron will be trained on audio-based spectral features to estimate vocal impairment and generate complementary UPDRS predictions.
+\\\\
+Finally, the outputs from each task-specific model will be integrated into a unified multimodal framework designed to capture cross-modal relationships and provide a more comprehensive representation of a user's motor and vocal status. The integrated system will be evaluated on its accuracy, generalizability, and robustness across datasets, with emphasis on assessing its potential for real-world deployment in PD monitoring and early detection.
+\\\\
+For hardware, a custom PCB will integrate a ESP32-S3 microcontroller, MPU-6050 accelerometer, and Arducam camera module. The PCB will be designed using CAD software and fabricated using standard PCB manufacturing processes. The components will be soldered onto the PCB, which will then be housed in a 3D-printed enclosure designed for comfort and ease of use by patients. 
+
+\section{Risk and Safety}
+
+The software components of this project have no safety or risk concerns. There is minimal risk involved in the construction of the prototype, with the only threat to safety being the use of soldering. Proper soldering techniques will be followed, with possible assistance from experts to guide the process. Additionally, all soldering shall be performed under careful supervision.
+
+
+\section{Data Analysis}
+
+The analysis will focus on evaluating the performance and generalizability of the classification and regression models developed throughout the project. For each classification task—including freezing of gait prediction, fall detection, and tremor recognition—standard performance metrics will be computed, including accuracy, precision, recall, specificity, sensitivity, and F1 score. These metrics will be derived from confusion matrices generated during evaluation, allowing for a detailed examination of false positives, false negatives, and class-specific error patterns. In addition to discrete performance measures, continuous threshold-based analyses will be performed by generating receiver operating characteristic (ROC) curves and precision–recall (PR) curves, enabling quantification of model discrimination through area-under-curve (AUC) metrics. These curves will provide insight into how model performance varies across decision thresholds and will help identify optimal operating points for real-time and clinical deployment.
+\\\\
+To ensure rigorous validation, all models will undergo ten-fold cross-validation, in which the dataset is split into ten equal folds, with nine folds used for training and one fold for testing in rotating sequence. Average values of accuracy, sensitivity, specificity, and F1 score across all folds will be reported to assess consistency and reduce sampling bias. In parallel, leave-one-subject-out (LOSO) validation will be applied to evaluate generalization across participants; this approach is particularly important in clinical research to ensure that models do not inadvertently memorize subject-specific movement patterns. Comparisons between the ten-fold and LOSO results will provide insight into robustness, overfitting tendencies, and cross-subject stability. Where possible, results will also be compared to baseline models and values reported in prior literature to contextualize expected performance gains.
+\\\\
+For the regression tasks used to predict UPDRS scores from voice and keystroke features, analysis will include computation of $R^2$, mean absolute error (MAE), and root-mean-square error (RMSE). Scatter plots comparing predicted versus actual values will be used to visualize model alignment with the ideal $y = x$ line, and statistical measures of residual error will be examined to determine systematic deviations or heteroskedasticity. These analyses will establish whether the regression outputs are sufficiently accurate for clinical interpretation and whether any preprocessing adjustments or model refinements are required.
+\\\\
+Graphical analyses will be used throughout the study to summarize trends and highlight differences between model architectures, feature sets, and windowing configurations. Expected visualizations include confusion matrices, ROC and PR curves, metric distribution plots, and regression alignment graphs. In addition, comparative narrative summaries will document how the proposed models are expected to perform relative to existing work, with attention to class imbalance, signal noise, window overlap effects, and computational complexity.
+
+\nocite{*}
+
+
+\begingroup
+\scriptsize  % or \scriptsize for smaller font
+\setlength{\parskip}{0pt}      % remove extra space between entries
+\setlength{\itemsep}{0pt}      % remove extra space between items
+\bibliographystyle{unsrt}      % or your chosen style
+\bibliography{references}      % your .bib file
+\endgroup
+
+\end{document}
